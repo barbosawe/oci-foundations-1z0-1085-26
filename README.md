@@ -3,7 +3,7 @@
 Documentação técnica, guia passo a passo oficial de preparação e anotações completas do curso **Oracle Cloud Infrastructure (OCI) Foundations Associate**.
 
 🌐 **[Acessar o Livro / Documentação Online (GitHub Pages)](https://SEU-USUARIO.github.io/oci-foundations-1z0-1085-26/)**  
-🏅 **[Verificar Credencial Oficial Oracle](https://lnkd.in/dvU8jFNu)**
+🏅 **[Verificar Credencial Oficial Oracle](https://catalog-education.oracle.com/ords/certview/sharebadge?id=F819DB052CB6EE97AF7FCAE421F0AC48C742D6E8C77E2F68294649260E6C3892)**
 
 ---
 
@@ -28,5 +28,5 @@ Documentação técnica, guia passo a passo oficial de preparação e anotaçõe
 ## ✍️ Autor
 **Wellington da Conceição**  
 *Analista de Cloud | Cloud Computing | Oracle Cloud Infrastructure (OCI) & Microsoft Azure*  
-- 🔗 [LinkedIn](https://www.linkedin.com/in/SEU-PERFIL)
-- 💻 [GitHub](https://github.com/SEU-USUARIO)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/barbosa-wellington/)
+- 💻 [GitHub](https://github.com/barbosawe)
