@@ -2,7 +2,7 @@
 
 Documentação técnica, guia passo a passo oficial de preparação e anotações completas do curso **Oracle Cloud Infrastructure (OCI) Foundations Associate**.
 
-🌐 **[Acessar o Livro / Documentação Online (GitHub Pages)](https://SEU-USUARIO.github.io/oci-foundations-1z0-1085-26/)**  
+🌐 **[Acessar o Livro / Documentação Online (GitHub Pages)](https://barbosawe.github.io/oci-foundations-1z0-1085-26/)**
 🏅 **[Verificar Credencial Oficial Oracle](https://catalog-education.oracle.com/ords/certview/sharebadge?id=F819DB052CB6EE97AF7FCAE421F0AC48C742D6E8C77E2F68294649260E6C3892)**
 
 ---
@@ -21,7 +21,11 @@ Documentação técnica, guia passo a passo oficial de preparação e anotaçõe
 
 ## 📂 Conteúdo do Repositório
 - `index.html` & `style.css` — Portal web interativo com o passo a passo oficial da certificação e guia rápido de revisão.
-- `docs/FundamentosdainfraestruturaOracleCloud.html` — Apostila completa com as transcrições revisadas e demonstrações práticas do curso.
+- `docs/FundamentosdainfraestruturaOracleCloud.html` — Apostila de revisão OCI, incorporada ao portal e disponível para leitura independente.
+
+## Publicação no GitHub Pages
+
+O workflow em `.github/workflows/pages.yml` publica o site automaticamente após cada atualização na branch `main`. Para ativar a publicação inicial, acesse **Settings → Pages**, selecione **GitHub Actions** como origem e execute novamente o workflow, se necessário.
 
 ---
 

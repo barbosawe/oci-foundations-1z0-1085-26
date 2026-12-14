@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Apostila de revisão para Oracle Cloud Infrastructure Foundations Associate." />
+  <title>Apostila de Revisão OCI Foundations</title>
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .study-content {
+      max-width: 860px;
+      margin: 40px auto;
+      padding: 36px;
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+    }
+
+    .study-content h1,
+    .study-content h2,
+    .study-content h3 {
+      color: var(--oracle-dark);
+    }
+
+    .study-content h1 {
+      margin-bottom: 12px;
+    }
+
+    .study-content h2 {
+      margin: 32px 0 12px;
+      padding-left: 12px;
+      border-left: 4px solid var(--oracle-red);
+    }
+
+    .study-content h3 {
+      margin: 20px 0 8px;
+    }
+
+    .study-content p,
+    .study-content ul,
+    .study-content ol {
+      margin: 10px 0;
+    }
+
+    .study-content ul,
+    .study-content ol {
+      padding-left: 24px;
+    }
+
+    .study-content a {
+      color: #a9392a;
+    }
+
+    .study-content .notice {
+      padding: 14px 16px;
+      border-left: 4px solid var(--oracle-red);
+      background: #fff5f3;
+    }
+
+    .study-content .table-wrapper {
+      margin: 16px 0;
+    }
+
+    @media (max-width: 600px) {
+      .study-content {
+        margin: 20px auto;
+        padding: 22px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <span class="badge">Material de apoio • 1Z0-1085-26</span>
+      <h1>Apostila de Revisão OCI Foundations</h1>
+      <p class="subtitle">Conceitos essenciais para organizar seus estudos da Oracle Cloud Infrastructure.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="../index.html">Voltar ao guia principal</a>
+        <a class="btn btn-outline" href="https://mylearn.oracle.com/" target="_blank" rel="noopener noreferrer">Oracle MyLearn</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="study-content">
+      <p class="notice"><strong>Importante:</strong> este é um material independente de revisão, não uma publicação oficial da Oracle. Consulte o conteúdo e os requisitos atuais do exame na trilha oficial antes de agendar a prova.</p>
+
+      <h2>1. Como organizar a preparação</h2>
+      <ol>
+        <li>Acesse o Oracle MyLearn e procure a trilha atual para OCI Foundations Associate.</li>
+        <li>Estude os quatro domínios do exame e dê mais tempo aos tópicos com maior peso.</li>
+        <li>Revise os conceitos e compare os serviços que resolvem problemas semelhantes.</li>
+        <li>Pratique com os materiais oficiais e simulados disponíveis na trilha.</li>
+        <li>Confirme formato, duração e nota de aprovação na página oficial antes de marcar o exame.</li>
+      </ol>
+
+      <h2>2. Regiões e arquitetura física</h2>
+      <h3>Regiões</h3>
+      <p>Uma região OCI é uma área geográfica que contém a infraestrutura de nuvem. A escolha da região deve considerar latência para usuários, requisitos de residência de dados, disponibilidade dos serviços e necessidades de recuperação.</p>
+      <h3>Availability Domains e Fault Domains</h3>
+      <p>Um Availability Domain (AD) é um ou mais data centers isolados dentro de uma região. Regiões podem ter um ou mais ADs. Fault Domains são agrupamentos de hardware dentro de um AD usados para reduzir o impacto de falhas de infraestrutura.</p>
+      <ul>
+        <li>Distribua recursos entre Fault Domains para reduzir a dependência de um único grupo de hardware.</li>
+        <li>Quando a região oferece vários ADs, distribua recursos entre ADs para obter isolamento maior.</li>
+        <li>Verifique as características da região escolhida: a topologia não é igual em todas as regiões.</li>
+      </ul>
+
+      <h2>3. Serviços essenciais</h2>
+      <h3>Compute</h3>
+      <p>Compute executa cargas de trabalho. As opções incluem instâncias de máquina virtual e bare metal. Contêineres e aplicações serverless podem ser executados com serviços como OKE e Functions, conforme os requisitos da aplicação.</p>
+      <h3>Networking</h3>
+      <p>Uma Virtual Cloud Network (VCN) é uma rede virtual isolada. Sub-redes organizam recursos e podem ser públicas ou privadas. Tabelas de rotas e regras de segurança controlam os caminhos e o tráfego.</p>
+      <ul>
+        <li><strong>Internet Gateway:</strong> conecta recursos com endereços públicos à internet, conforme as rotas e regras de segurança.</li>
+        <li><strong>NAT Gateway:</strong> permite que recursos privados iniciem conexões para destinos públicos, sem aceitar conexões iniciadas pela internet.</li>
+        <li><strong>Service Gateway:</strong> permite acesso privado a serviços Oracle suportados, como Object Storage, sem usar um gateway de internet.</li>
+        <li><strong>Dynamic Routing Gateway (DRG):</strong> conecta uma VCN a redes externas, como ambientes locais ou outras redes.</li>
+        <li><strong>FastConnect:</strong> fornece conectividade privada dedicada entre uma rede local e a OCI.</li>
+        <li><strong>Network Security Groups (NSGs):</strong> aplicam regras de tráfego a recursos de rede específicos, como VNICs.</li>
+      </ul>
+      <h3>Storage</h3>
+      <ul>
+        <li><strong>Block Volume:</strong> volumes em bloco persistentes para anexar a instâncias.</li>
+        <li><strong>Object Storage:</strong> armazenamento de objetos acessado por API, adequado a dados não estruturados e arquivos.</li>
+        <li><strong>File Storage:</strong> sistema de arquivos compartilhado acessado por múltiplos clientes.</li>
+        <li><strong>Archive Storage:</strong> armazenamento de baixo custo para dados acessados raramente.</li>
+        <li><strong>Armazenamento local:</strong> armazenamento NVMe local pode oferecer alto desempenho, mas não deve ser tratado como substituto de armazenamento persistente independente.</li>
+      </ul>
+      <h3>Databases</h3>
+      <p>A OCI oferece serviços de banco de dados gerenciados e autônomos. A escolha depende do mecanismo, do nível de administração desejado, do padrão de carga e dos requisitos de disponibilidade e recuperação.</p>
+
+      <h2>4. Segurança e identidade</h2>
+      <h3>Responsabilidade compartilhada</h3>
+      <p>A Oracle protege a infraestrutura da nuvem. O cliente continua responsável por aspectos da configuração e do uso, como identidades, permissões, dados e configuração de suas aplicações. A divisão exata depende do serviço utilizado.</p>
+      <h3>IAM e políticas</h3>
+      <p>Identity and Access Management (IAM) controla quem pode acessar recursos e quais ações pode executar. Políticas definem permissões para grupos ou outros principais em escopos como tenancy e compartments.</p>
+      <p>Os verbos de política indicam níveis progressivos de acesso:</p>
+      <ul>
+        <li><strong>inspect:</strong> listar recursos e consultar informações básicas.</li>
+        <li><strong>read:</strong> consultar informações mais completas do recurso.</li>
+        <li><strong>use:</strong> trabalhar com recursos existentes, sem todas as permissões de administração.</li>
+        <li><strong>manage:</strong> administrar recursos e executar ações de controle mais amplas.</li>
+      </ul>
+      <p>Conceda apenas as permissões necessárias e prefira escopos restritos em vez de permissões amplas na tenancy.</p>
+      <h3>Serviços de segurança</h3>
+      <ul>
+        <li><strong>Cloud Guard:</strong> identifica problemas de segurança e configurações arriscadas, com opções de resposta.</li>
+        <li><strong>Security Zones:</strong> aplicam políticas que impedem determinadas operações incompatíveis com uma postura de segurança definida.</li>
+        <li><strong>Vault:</strong> gerencia chaves de criptografia e segredos.</li>
+        <li><strong>Web Application Firewall (WAF):</strong> ajuda a proteger aplicações web contra tráfego malicioso.</li>
+      </ul>
+
+      <h2>5. Governança e custos</h2>
+      <ul>
+        <li><strong>Compartments:</strong> organizam recursos e ajudam a delimitar políticas, acesso e custos.</li>
+        <li><strong>Budgets:</strong> ajudam a monitorar gastos em relação a um limite planejado; não substituem a revisão do consumo.</li>
+        <li><strong>Quotas:</strong> restringem o uso de famílias de recursos em escopos definidos.</li>
+        <li><strong>Tags:</strong> adicionam metadados para organizar e acompanhar recursos; tags definidas podem ser controladas por políticas.</li>
+        <li><strong>Modelos de cobrança:</strong> avalie compromissos, créditos e licenciamento de acordo com os termos atuais da Oracle.</li>
+      </ul>
+
+      <h2>6. Gatilhos de revisão</h2>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr><th>Necessidade</th><th>Conceito para revisar</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Isolar instâncias de falhas em grupos de hardware</td><td>Fault Domains</td></tr>
+            <tr><td>Acesso de saída à internet por uma sub-rede privada</td><td>NAT Gateway</td></tr>
+            <tr><td>Acesso privado a serviços Oracle suportados</td><td>Service Gateway</td></tr>
+            <tr><td>Conexão privada dedicada com uma rede local</td><td>FastConnect</td></tr>
+            <tr><td>Regras de tráfego associadas a VNICs específicas</td><td>Network Security Groups</td></tr>
+            <tr><td>Impedir configurações que violem regras de segurança</td><td>Security Zones</td></tr>
+            <tr><td>Encontrar configurações inseguras e orientar respostas</td><td>Cloud Guard</td></tr>
+            <tr><td>Restringir quantidade de recursos em um escopo</td><td>Quotas</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>7. Checklist antes da prova</h2>
+      <ul>
+        <li>Consigo distinguir região, AD e Fault Domain?</li>
+        <li>Sei quando usar gateways de internet, NAT e serviço?</li>
+        <li>Consigo diferenciar Block, Object, File e Archive Storage?</li>
+        <li>Entendo como compartments e políticas IAM afetam o acesso?</li>
+        <li>Sei diferenciar Cloud Guard, Security Zones, Vault e WAF?</li>
+        <li>Revisei os serviços e o formato do exame na trilha oficial atual?</li>
+      </ul>
+
+      <p>Consulte a documentação oficial em <a href="https://docs.oracle.com/en-us/iaas/Content/home.htm" target="_blank" rel="noopener noreferrer">Oracle Cloud Infrastructure Documentation</a> e os cursos disponíveis no <a href="https://mylearn.oracle.com/" target="_blank" rel="noopener noreferrer">Oracle MyLearn</a>.</p>
+    </article>
+  </main>
+</body>
+</html>
