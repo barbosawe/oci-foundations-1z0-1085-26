@@ -31,7 +31,7 @@ O workflow em `.github/workflows/pages.yml` publica o site automaticamente após
 ---
 
 ## ✍️ Autor
-**Wellington da Conceição**  
+**Wellington da Barbosa**  
 *Analista de Cloud | Cloud Computing | Oracle Cloud Infrastructure (OCI) & Microsoft Azure*  
 - 🔗 [LinkedIn](https://www.linkedin.com/in/barbosa-wellington/)
 - 💻 [GitHub](https://github.com/barbosawe)
