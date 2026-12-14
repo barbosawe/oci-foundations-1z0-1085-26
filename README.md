@@ -22,6 +22,7 @@ Documentação técnica, guia passo a passo oficial de preparação e anotaçõe
 ## 📂 Conteúdo do Repositório
 - `index.html` & `style.css` — Portal web interativo com o passo a passo oficial da certificação e guia rápido de revisão.
 - `docs/FundamentosdainfraestruturaOracleCloud.html` — Apostila de revisão OCI, incorporada ao portal e disponível para leitura independente.
+- `docs/Fundamentos da infraestrutura Oracle Cloud - 1Z0-1085-26 .pdf` — Apostila completa das aulas em português, disponível para download no portal.
 
 ## Publicação no GitHub Pages
 
