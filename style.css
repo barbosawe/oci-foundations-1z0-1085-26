@@ -192,36 +192,17 @@ th {
   border: none;
 }
 
-/* Footer & Signature */
+/* Footer */
 .footer {
   background-color: var(--oracle-dark);
   color: #e0e0e0;
-  padding: 40px 0 28px;
+  padding: 24px 0;
   margin-top: 60px;
   text-align: center;
 }
 
-.signature-box h3 {
-  color: #ffffff;
-  font-size: 1.3rem;
-  margin-bottom: 6px;
-}
-
-.cred-note {
-  color: #aaaaaa;
-  font-size: 0.9rem;
-  margin: 10px 0 16px;
-}
-
-.social-links a {
-  color: #ff8a7a;
-  text-decoration: none;
-  font-weight: 600;
-  margin: 0 6px;
-}
-
 .copy {
-  margin-top: 24px;
+  margin-top: 0;
   font-size: 0.85rem;
   color: #888888;
 }
